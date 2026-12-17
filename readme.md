@@ -243,6 +243,7 @@ Website | Description
 [Freebiesbug](https://freebiesbug.com/) | Hand-picked resources for web designer and developers, constantly updated.
 [Sketch App Sources](https://www.sketchappsources.com/) | Icons, UI Kits, Wireframes, iOS, Android Templates for Sketch
 [Figma Community](https://www.figma.com/community) | Explore, install, use, and remix thousands of files and plugins
+[SpokesX Video & Safe-Zone Tools](https://www.spokesx.com/tools) | Free browser-only 9:16 mobile UI safe-zone checker, HTML5 WebVTT/SRT caption readability inspector, and video storyboard planner.
 [Uplabs](https://www.uplabs.com/) | Unlimited UI Kits, Icons, Templates, Themes and More (free & premium )
 [GrapicBurger](https://graphicburger.com/) | Design resources.
 [InvisionApp](https://www.invisionapp.com/inside-design/design-resources/) | Browse our library of free, high-quality UI kits, icon packs, and mockups
