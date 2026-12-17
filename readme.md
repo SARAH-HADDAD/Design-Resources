@@ -59,6 +59,7 @@ Website | Description
 [GetWaves](https://getwaves.io/) | SVG wave generator.
 [Fffuel](https://fffuel.co) | Generative gradient patterns, shapes & textures.
 [SVGator](https://www.svgator.com) | Online SVG animation tool to design and export animated SVGs, Lottie, GIFs, and videos without coding.
+|[Pseudo Generator](https://pseudo-generator.com/) | Username and gamertag generator with style, length and theme filters.
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
@@ -88,6 +89,7 @@ Website | Description
 [Colorable](https://colorable.jxnblk.com/) | Take a set color palette and get contrast values for every possible combination.
 [Paletton](https://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF) | It allows you to do is build up a palette based on some proportion.
 [Color Genius](https://colorgenius.art/) | A free color perception game: match RGB colors by eye to train your color sense.
+|[Color Palette](https://color-palette.net/) | Build complementary, analogous, triadic and monochromatic palettes and copy the HEX values.
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
@@ -198,6 +200,7 @@ Website | Description
 [WhatTheFont](https://www.myfonts.com/pages/whatthefont)| WhatTheFont uses deep learning to search our collection of over 230,000 font styles and find the best match for the fonts in your photo.
 [Fontjoy](https://fontjoy.com/)| Generate font combinations with deep learning.
 [Variables Fonts](https://v-fonts.com/)| Allow one font to contain multiple stylistic variations.
+[Font Picker](https://font-picker.com/) | Preview Google Fonts with your own sample text and copy the CSS for the chosen font.
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
