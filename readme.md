@@ -88,6 +88,7 @@ Website | Description
 [Colorable](https://colorable.jxnblk.com/) | Take a set color palette and get contrast values for every possible combination.
 [Paletton](https://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF) | It allows you to do is build up a palette based on some proportion.
 [Color Genius](https://colorgenius.art/) | A free color perception game: match RGB colors by eye to train your color sense.
+[Color Temperature Kelvin Chart](https://blenderapi.com/render-glossary/color/color-temperature-kelvin/) | Blackbody light colors from 1000K to 15000K as sRGB hex swatches, with linear Rec.709 and ACEScg values and CSV or JSON export.
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
