@@ -59,6 +59,7 @@ Website | Description
 [GetWaves](https://getwaves.io/) | SVG wave generator.
 [Fffuel](https://fffuel.co) | Generative gradient patterns, shapes & textures.
 [SVGator](https://www.svgator.com) | Online SVG animation tool to design and export animated SVGs, Lottie, GIFs, and videos without coding.
+[DrawMini](https://drawmini.com) | Free Paint-style drawing app in the browser for Chromebooks and other devices without Windows. No account, local autosave, PNG export.
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
