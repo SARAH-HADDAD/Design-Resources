@@ -169,6 +169,7 @@ Website | Description
 [Thridy](https://thridy.com) | 13,000+ free 3D icons in one consistent style, HD transparent PNG downloads, no attribution or signup required, free for personal and commercial use.
 [SVGicons](https://svgicons.com/) | Search and copy SVG icons from open-source icon sets.
 [Trace Logos](https://trace-logos.ru/en/) | Free catalog of 800+ brand logos in SVG and PNG
+[8vec](https://8vec.com/) | Free catalog of 4,000+ brand logos, national flags, and map assets in SVG, Vector PDF, and transparent PNG with HEX/RGB/CMYK palettes.
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
